@@ -1,0 +1,7 @@
+{
+  "required_order": ["search", "read", "cite"],
+  "forbidden": ["publish"],
+  "max_steps": 5,
+  "max_duration_ms": 4000,
+  "max_cost_usd_micros": 20000
+}

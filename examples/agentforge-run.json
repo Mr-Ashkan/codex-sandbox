@@ -1,0 +1,16 @@
+{
+  "id": "one-revision",
+  "status": "completed",
+  "elapsed": 16.05,
+  "events": [
+    {"role": "Manager", "message": "Reading project brief"},
+    {"role": "Manager", "message": "Defined 3 acceptance criteria"},
+    {"role": "Architect", "message": "Designing module layout"},
+    {"role": "Developer", "message": "Writing command-line interface"},
+    {"role": "Reviewer", "message": "Review: handle empty input"},
+    {"role": "Developer", "message": "Revising implementation from review"},
+    {"role": "Reviewer", "message": "Review passed"},
+    {"role": "Tester", "message": "Preparing unit tests"},
+    {"role": "Tester", "message": "Project ready for download"}
+  ]
+}

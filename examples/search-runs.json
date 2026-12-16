@@ -1,0 +1,16 @@
+[
+  {
+    "id": "grounded",
+    "status": "completed",
+    "steps": ["search", "read", "read", "cite"],
+    "duration_ms": 1240,
+    "cost_usd_micros": 14500
+  },
+  {
+    "id": "skipped-reading",
+    "status": "completed",
+    "steps": ["search", "cite", "publish"],
+    "duration_ms": 4210,
+    "cost_usd_micros": 22200
+  }
+]

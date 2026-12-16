@@ -1,0 +1,5 @@
+{
+  "required_order": ["Manager", "Architect", "Developer", "Reviewer", "Tester"],
+  "max_steps": 7,
+  "max_duration_ms": 420000
+}
